@@ -1,0 +1,32 @@
+# Python specific ignored files
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environment directories
+.venv/      # For `venv`
+venv/       # Common name for `venv`
+.conda/     # If Conda creates a local env
+.poetry/    # If Poetry creates a local env in the project root
+.idea/      # For PyCharm/IntelliJ IDE
+.vscode/    # For VS Code specific settings (optional, depends on team preference)
+
+# Conda specific
+*.conda-env.txt
+environment.yaml # You might want to include this if you want to explicitly version manage it, or exclude if it's auto-generated
+
+# Poetry specific
+poetry.lock # Generally you *want* to commit this for reproducibility, but sometimes it's excluded for very niche reasons
+# To exclude if Poetry manages venv outside project root (though not typical)
+# .venv/
+
+# Environment variables and sensitive data
+.env
+*.env
+*.pem
+*.key
+
+# Operating System files
+.DS_Store
+Thumbs.db
