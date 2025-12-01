@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "my-agent-project"
+version = "0.1.0"
+description = ""
+authors = ["bababeykmmahdi <bababeykmmahdi@gmail.com>"]
+readme = "README.md"
+packages = [{ include = "my_agent_project", from = "src" }]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4.0.0"
+openai = "^2.8.1"
+langchain = "^1.1.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
