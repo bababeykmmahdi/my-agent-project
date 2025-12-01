@@ -1,5 +1,6 @@
 # biotech_agent/agent.py
-from langchain.schema import HumanMessage
+#from langchain.schema import HumanMessage
+from langchain_core.messages import HumanMessage, SystemMessage, AIMessage
 from openai import OpenAI
 import os
 
